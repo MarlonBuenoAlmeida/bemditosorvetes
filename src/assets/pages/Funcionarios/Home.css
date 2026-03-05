@@ -1,0 +1,77 @@
+.container-home-all-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 400px;
+}
+.container-home-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+.container-img-home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+.container-img-grupo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 100%;
+}
+.container-icon-home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 150px;
+  height: 180px;
+  margin-top: 10px;
+  background-color: rgba(37, 145, 64, 0.887);
+  border: 1px solid black;
+  border-radius: 10px;
+  text-align: center;
+}
+.container-img {
+  border: 1px solid black;
+  border-radius: 10px;
+}
+.link-home {
+  text-decoration: none;
+  color: black;
+}
+.hidden-input-file {
+    width: 0.1px;
+    height: 0.1px;
+    opacity: 0;
+    overflow: hidden;
+    position: absolute;
+    z-index: -1;
+}
+.wallpaper-custom-button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 3px;
+    background-color: #007bff; /* Cor azul, mesma dos botões anteriores */
+    color: white;
+    cursor: pointer;
+    text-align: center;
+    display: inline-block;
+    transition: background-color 0.2s;
+}
+.wallpaper-config-container{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: end;
+  width: 99%;
+  margin-top: 10px;
+}

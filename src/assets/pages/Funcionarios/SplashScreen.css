@@ -1,0 +1,25 @@
+.splash-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffffb2; 
+    z-index: 9999;
+    transition: transform 1.5s ease-in-out, opacity 1s ease-out; 
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.splash-logo {
+    max-width: 50%; 
+    height: auto;
+}
+
+.slide-up-end {
+    transform: translateY(-100vh);
+    opacity: 0;
+}

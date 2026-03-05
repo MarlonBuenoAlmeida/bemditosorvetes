@@ -1,0 +1,289 @@
+.container-comandas-toda {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+.container-data-selecao{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  margin-top: 10px;
+}
+.data-hoje{
+  font-size: 20px;
+  font-weight: bold;
+}
+.container-busca-comanda{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 1000px;
+}
+.container-label-comanda{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  width: 280px;
+  height: 45px;
+  background-color: rgb(86, 226, 105);
+  border-radius: 5px;
+}
+.input-n-comanda{
+  width: 100px;
+  text-align: center;
+  border-radius: 5px;
+  height: 30px;
+}
+.container-titulo-comandas {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  width: 1000px;
+  background-color: aliceblue;
+}
+.container-titulo-comandas-valores {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  width: 1000px;
+  background-color: aliceblue;
+  overflow-y: scroll;
+  scrollbar-width: none;
+  transition: background-color 0.3s ease;
+}
+.container-cada-info-comandas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid black;
+  width: 200px;
+  background-color: rgba(129, 195, 124, 0.839);
+}
+.container-cada-info-comandas-valores {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: start;
+  width: 300px;
+  height: 45px;
+  border: 1px solid black;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  white-space: nowrap;
+  background-color: aliceblue;
+}
+.container-cada-info-comandas-valores-nome {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  width: 300px;
+  height: 45px;
+  border: 1px solid black;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  white-space: nowrap;
+}
+.container-cada-info-comandas-valores-edit-salvar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  height: 45px;
+  border: 1px solid black;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  white-space: nowrap;
+}
+.container-icon-comandas-editar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  background-color: rgb(90, 177, 100);
+  font-size: large;
+  width: 100px;
+  height: 35px;
+  border-radius: 10px;
+  border: 1px solid black;
+}
+.container-icon-comandas-salvar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  background-color: rgba(63, 211, 34, 0.863);
+  font-size: large;
+  width: 100px;
+  height: 35px;
+  border-radius: 10px;
+  border: 1px solid black;
+}
+.container-icon-comandas-editar:hover {
+  background-color: bisque;
+}
+.container-icon-comandas-salvar:hover {
+  background-color: bisque;
+}
+.select-comandas {
+  width: 100%;
+  height: 100%;
+  text-align: center;
+}
+.status-pago {
+  background-color: #31d631d0;
+  color: black;
+  
+}
+.status-não-efetuado {
+  background-color: #f06060;
+  color: black;
+}
+.salvo-sucesso{
+  padding: 5px;
+  margin: 5px;
+  font-size: 25px;
+
+}
+.botao-comandas-editar{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  background-color: rgb(90, 177, 100);
+  font-size: large;
+  width: 100px;
+  height: 35px;
+  border-radius: 10px;
+  border: 1px solid black;
+}
+.botao-comandas-editar:hover{
+  background-color: rgba(59, 113, 230, 0.87);
+}
+.botao-comandas-salvar{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  background-color: rgb(212, 255, 227);
+  font-size: large;
+  width: 100px;
+  height: 35px;
+  border-radius: 10px;
+  border: 1px solid black;
+}
+.botao-comandas-salvar:hover{
+  background-color: rgba(59, 113, 230, 0.87);
+}
+.container-titulo-itens-ind{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background-color: #f06060;
+}
+.container-valores-itens-ind{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  
+}
+.container-cada-info-comandas-acresc{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid black;
+  width: 100%;
+  height: 25px;
+}
+.container-select-acresc{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: start;
+  border: 1px solid black;
+  width: 100%;
+  height: 25px;
+}
+.container-select-acresc-preco{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid black;
+  width: 100%;
+  height: 25px;
+}
+.select-acresc{
+  width: 100%;
+  height: 25px;
+  background-color: antiquewhite;
+}
+.container-acrescimo-botoes{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid black;
+  width: 100%;
+  height: 25px;
+}
+.container-botoes-salvar{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: end;
+  border: 1px solid black;
+  width: 100%;
+  height: 25px;
+}
+.botao-acrescimo-adicionar{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  border-radius: 10px;
+  width: 200px;
+  background-color: rgb(188, 228, 192);
+  font-size: large;
+}
+.botao-acrescimo-confirmar{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  border-radius: 10px;
+  width: 200px;
+  background-color: rgb(90, 177, 100);
+  font-size: large;
+}
+.campo-somente-leitura-acresc{
+  display: flex;
+  align-items: center;
+  background-color: antiquewhite;
+  width: 100%;
+  height: 25px;
+}
+.container-select-acresc-preco{
+  display: flex;
+  align-items: center;
+  background-color: antiquewhite;
+  width: 100%;
+  height: 25px;
+}
